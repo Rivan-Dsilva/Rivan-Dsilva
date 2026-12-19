@@ -8,13 +8,13 @@
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-graph?username=rivan-dsilva&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240508160%3Fv%3D4&mode=light&v=2026-11-11" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-graph?username=rivan-dsilva&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240508160%3Fv%3D4&mode=dark&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/map-graph?username=rivan-dsilva&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240508160%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Rivan Dsilva's projects" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-legend?username=rivan-dsilva&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=rivan-dsilva&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-legend?username=rivan-dsilva&mode=dark&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=rivan-dsilva&mode=light&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
       
 <div align="center">
@@ -34,7 +34,7 @@
  ## Backend
 <p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express" /></p>
 
-> ## Database
+ ## Database
 <p align="center">  <img src="https://skillicons.dev/icons?i=mysql,mongodb" /> </p>
 
 
