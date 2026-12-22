@@ -112,8 +112,8 @@ A simple C-based number guessing game where players try to guess a randomly gene
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rivan-dsilva&show_icons=true&hide_border=false&bg_color=00&title_color=00FF41&icon_color=00F0FF&text_color=ff&border_color=00FF41&ring_color=FF00E5&include_all_commits=true&count_private=true&custom_title=%F0%9F%8E%AE%20PLAYER%20STATS" />
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rivan-dsilva&layout=compact&hide_border=false&bg_color=ff&title_color=00FF41&text_color=00&border_color=00F0FF&langs_count=8&custom_title=%E2%9A%94%EF%B8%8F%20WEAPON%20MASTERY" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rivan-dsilva&show_icons=true&hide_border=false&bg_color=ff&title_color=00FF41&icon_color=00F0FF&text_color=ff&border_color=00FF41&ring_color=FF00E5&include_all_commits=true&count_private=true&custom_title=%F0%9F%8E%AE%20PLAYER%20STATS" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rivan-dsilva&layout=compact&hide_border=false&bg_color=ff&title_color=00FF41&text_color=ff&border_color=00F0FF&langs_count=8&custom_title=%E2%9A%94%EF%B8%8F%20WEAPON%20MASTERY" />
 
 <img src="https://streak-stats.demolab.com?user=rivan-dsilva&theme=dark&background=ff&border=00FF41&ring=FF00E5&fire=FF00E5&currStreakNum=00FF41&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=ff&dates=ff&stroke=00FF41" />
 
