@@ -103,8 +103,8 @@ A simple C-based number guessing game where players try to guess a randomly gene
 
 <p align="center">
 <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=rivan-dsilva&theme=github-light&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300134092%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-        <img src="https://www.gitskins.com/api/section/stack?username=Rivan-dsilva&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300134092%3Fv%3D4&v=recruiter-stack-1&mode=light" width="100%" alt="Rivan technology stack" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stack?username=rivan-dsilva&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300134092%3Fv%3D4&v=recruiter-stack-1&mode=dark" />
+        <img src="https://www.gitskins.com/api/section/stack?username=Rivan-dsilva&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300134092%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Rivan technology stack" />
 </picture>
 </p>
 
